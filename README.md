@@ -5,15 +5,15 @@
 </picture>
 
 <p align="center">
-  <a href="https://rezayaghoubi.site/"><img src="assets/badges/contact-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/"><img src="assets/badges/contact-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://t.me/Re_ygh"><img src="assets/badges/contact-telegram.svg" alt="Telegram"></a>
-  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf"><img src="assets/badges/contact-resume.svg" alt="Résumé (PDF)"></a>
+  <a href="https://rezayaghoubi.site/"><img src="assets/badges/contact-portfolio.svg?v=2" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/"><img src="assets/badges/contact-linkedin.svg?v=2" alt="LinkedIn"></a>
+  <a href="https://t.me/Re_ygh"><img src="assets/badges/contact-telegram.svg?v=2" alt="Telegram"></a>
+  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf"><img src="assets/badges/contact-resume.svg?v=2" alt="Résumé (PDF)"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/re-ygh?tab=followers"><img src="https://img.shields.io/github/followers/re-ygh?style=flat-square&amp;label=Followers&amp;labelColor=303744&amp;color=A85E32" alt="GitHub followers"></a>
-  <a href="https://github.com/re-ygh?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fre-ygh&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;labelColor=303744&amp;color=A85E32" alt="Public repositories"></a>
+  <a href="https://github.com/re-ygh?tab=repositories"><img src="assets/badges/status-repositories.svg" alt="Explore public repositories"></a>
   <img src="assets/badges/status-location.svg" alt="Based in Iran">
   <img src="assets/badges/status-availability.svg" alt="Open to remote work">
 </p>
@@ -77,44 +77,44 @@
 
 <p align="center"><strong>Languages &amp; web fundamentals</strong></p>
 <p align="center">
-  <img src="assets/badges/javascript.svg" alt="JavaScript">
-  <img src="assets/badges/python.svg" alt="Python">
-  <img src="assets/badges/java.svg" alt="Java">
-  <img src="assets/badges/cplusplus.svg" alt="C++17">
-  <img src="assets/badges/html.svg" alt="HTML5">
-  <img src="assets/badges/css.svg" alt="CSS">
+  <img src="assets/badges/javascript.svg?v=2" alt="JavaScript">
+  <img src="assets/badges/python.svg?v=2" alt="Python">
+  <img src="assets/badges/java.svg?v=2" alt="Java">
+  <img src="assets/badges/cplusplus.svg?v=2" alt="C++17">
+  <img src="assets/badges/html.svg?v=2" alt="HTML5">
+  <img src="assets/badges/css.svg?v=2" alt="CSS">
 </p>
 
 <p align="center"><strong>Frameworks &amp; libraries</strong></p>
 <p align="center">
-  <img src="assets/badges/react.svg" alt="React">
-  <img src="assets/badges/nextjs.svg" alt="Next.js">
-  <img src="assets/badges/tailwind.svg" alt="Tailwind CSS">
-  <img src="assets/badges/nodejs.svg" alt="Node.js">
-  <img src="assets/badges/fastapi.svg" alt="FastAPI">
-  <img src="assets/badges/prisma.svg" alt="Prisma">
-  <img src="assets/badges/pytorch.svg" alt="PyTorch">
-  <img src="assets/badges/opencv.svg" alt="OpenCV">
+  <img src="assets/badges/react.svg?v=2" alt="React">
+  <img src="assets/badges/nextjs.svg?v=2" alt="Next.js">
+  <img src="assets/badges/tailwind.svg?v=2" alt="Tailwind CSS">
+  <img src="assets/badges/nodejs.svg?v=2" alt="Node.js">
+  <img src="assets/badges/fastapi.svg?v=2" alt="FastAPI">
+  <img src="assets/badges/prisma.svg?v=2" alt="Prisma">
+  <img src="assets/badges/pytorch.svg?v=2" alt="PyTorch">
+  <img src="assets/badges/opencv.svg?v=2" alt="OpenCV">
 </p>
 <p align="center"><sub>REST APIs · Responsive design · RTL UI · Computer vision</sub></p>
 
 <p align="center"><strong>Databases &amp; architecture</strong></p>
 <p align="center">
-  <img src="assets/badges/postgres.svg" alt="PostgreSQL">
-  <img src="assets/badges/supabase.svg" alt="Supabase">
-  <img src="assets/badges/sql.svg" alt="SQL">
+  <img src="assets/badges/postgres.svg?v=2" alt="PostgreSQL">
+  <img src="assets/badges/supabase.svg?v=2" alt="Supabase">
+  <img src="assets/badges/sql.svg?v=2" alt="SQL">
 </p>
 <p align="center"><sub>Database design · System design · Socket programming</sub></p>
 
 <p align="center"><strong>Testing &amp; delivery</strong></p>
 <p align="center">
-  <img src="assets/badges/git.svg" alt="Git">
-  <img src="assets/badges/actions.svg" alt="GitHub Actions">
-  <img src="assets/badges/vitest.svg" alt="Vitest">
-  <img src="assets/badges/playwright.svg" alt="Playwright">
-  <img src="assets/badges/docker.svg" alt="Docker">
-  <img src="assets/badges/linux.svg" alt="Linux">
-  <img src="assets/badges/vercel.svg" alt="Vercel">
+  <img src="assets/badges/git.svg?v=2" alt="Git">
+  <img src="assets/badges/actions.svg?v=2" alt="GitHub Actions">
+  <img src="assets/badges/vitest.svg?v=2" alt="Vitest">
+  <img src="assets/badges/playwright.svg?v=2" alt="Playwright">
+  <img src="assets/badges/docker.svg?v=2" alt="Docker">
+  <img src="assets/badges/linux.svg?v=2" alt="Linux">
+  <img src="assets/badges/vercel.svg?v=2" alt="Vercel">
 </p>
 
 <details>
@@ -133,8 +133,8 @@
 **Building something useful?** I'm interested in remote teams that value thoughtful engineering, practical problem-solving, and continuous learning.
 
 <p align="center">
-  <a href="https://rezayaghoubi.site/"><img src="assets/badges/contact-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/"><img src="assets/badges/contact-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://t.me/Re_ygh"><img src="assets/badges/contact-telegram.svg" alt="Telegram"></a>
-  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf"><img src="assets/badges/contact-resume.svg" alt="Résumé (PDF)"></a>
+  <a href="https://rezayaghoubi.site/"><img src="assets/badges/contact-portfolio.svg?v=2" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/"><img src="assets/badges/contact-linkedin.svg?v=2" alt="LinkedIn"></a>
+  <a href="https://t.me/Re_ygh"><img src="assets/badges/contact-telegram.svg?v=2" alt="Telegram"></a>
+  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf"><img src="assets/badges/contact-resume.svg?v=2" alt="Résumé (PDF)"></a>
 </p>
