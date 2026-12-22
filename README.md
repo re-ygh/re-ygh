@@ -11,34 +11,90 @@
   <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf">Résumé (PDF)</a>
 </p>
 
-## About me
+## <img src="assets/ui/about.svg" width="24" height="24" alt=""> &nbsp;About me
 
-I'm Reza, a full-stack software engineer and Computer Engineering student at the University of Guilan. I build useful web products end to end — from interfaces and APIs to databases, testing, and deployment.
+**Hey, I'm Reza.** A full-stack software engineer and Computer Engineering student at the University of Guilan.
 
-My interests include **product engineering, system design, and interactive web experiences**. I also work as a teaching assistant in Artificial Intelligence and Operating Systems, and I'm developing my mobile engineering skills.
+> I build useful products from idea to production — across interfaces, APIs, databases, testing, and deployment.
 
-I'm open to fully remote **software engineering, full-stack, frontend, and backend** opportunities.
+- **Engineering interests:** Product engineering, system design, and interactive web experiences.
+- **University:** Teaching assistant in Artificial Intelligence and Operating Systems.
+- **Currently exploring:** Mobile development and building more reliable, easy-to-use software.
 
-## Selected work
+**Open to fully remote roles** · Software engineering, full-stack, frontend, and backend.
 
-| Project | What I built |
-| :--- | :--- |
-| **[UniApp](https://myuniapp.ir/)** | Independent academic management platform. Founder and full-stack developer; class schedules, assignments, exams, and semester-level academic records. |
-| **[MineWear](https://minewear.ir/)** | Production e-commerce storefront, backend, inventory workflows, admin tools, and payment integrations. |
-| **Life HQ** | Personal Persian-language dashboard focused on planning, organization, and data visualization. A project overview is available on my portfolio; the dashboard itself is private. |
-| **[Interactive Portfolio](https://rezayaghoubi.site/)** | Bilingual, responsive personal website with orbital interactions, particle effects, a custom theme switcher, and project case studies. [Source code](https://github.com/re-ygh/portfolio) |
+## <img src="assets/ui/work.svg" width="24" height="24" alt=""> &nbsp;Selected work
 
-Find more learning projects, computer vision, systems programming, and university coursework in my pinned repositories below.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="assets/ui/uniapp-badge.svg" alt="Independent product"></p>
+      <h3><a href="https://myuniapp.ir/">UniApp</a></h3>
+      <p><strong>Founder &amp; full-stack developer</strong></p>
+      <p>Academic management platform for class schedules, assignments, exams, and semester-level academic records.</p>
+      <p><code>Next.js</code> <code>React</code> <code>PostgreSQL</code></p>
+      <p><a href="https://myuniapp.ir/">Visit product →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="assets/ui/minewear-badge.svg" alt="Production e-commerce"></p>
+      <h3><a href="https://minewear.ir/">MineWear</a></h3>
+      <p><strong>Full-stack developer</strong></p>
+      <p>Production clothing storefront, backend, inventory, admin workflows, and payment integrations.</p>
+      <p><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+      <p><a href="https://minewear.ir/">Visit store →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="assets/ui/lifehq-badge.svg" alt="Personal dashboard"></p>
+      <h3>Life HQ</h3>
+      <p><strong>Personal product</strong></p>
+      <p>Persian-language dashboard for planning, organization, and data visualization. The dashboard itself is private.</p>
+      <p><code>RTL UI</code> <code>Data visualization</code> <code>Browser storage</code></p>
+      <p><a href="https://rezayaghoubi.site/">Portfolio overview →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="assets/ui/portfolio-badge.svg" alt="Creative frontend"></p>
+      <h3><a href="https://rezayaghoubi.site/">Interactive Portfolio</a></h3>
+      <p><strong>Design &amp; frontend engineering</strong></p>
+      <p>Bilingual, responsive website with orbital motion, particle effects, a custom theme switcher, and project case studies.</p>
+      <p><code>Next.js</code> <code>React</code> <code>Creative coding</code></p>
+      <p><a href="https://rezayaghoubi.site/">Live site →</a> &nbsp;·&nbsp; <a href="https://github.com/re-ygh/portfolio">Source code →</a></p>
+    </td>
+  </tr>
+</table>
 
-## Engineering toolkit
+<sub>Explore additional systems, computer vision, and university projects in my pinned repositories below.</sub>
 
-| Area | Technologies and practices |
-| :--- | :--- |
-| **Frontend** | JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, responsive and RTL design |
-| **Backend & APIs** | Node.js, Python, FastAPI, REST APIs, Prisma |
-| **Data & architecture** | PostgreSQL, Supabase, SQL, database design, system design |
-| **Quality & delivery** | Git, GitHub Actions, Vitest, Playwright, Docker, Linux, Vercel |
-| **Systems & AI** | Java, C++17, PyTorch, OpenCV, socket programming |
+## <img src="assets/ui/toolkit.svg" width="24" height="24" alt=""> &nbsp;Engineering toolkit
+
+<p>
+  <img src="assets/ui/frontend.svg" width="24" height="24" alt=""> &nbsp;<strong>Frontend</strong><br>
+  <code>JavaScript</code> <code>React</code> <code>Next.js</code> <code>HTML</code> <code>CSS</code> <code>Tailwind CSS</code><br>
+  <sub>Responsive design · RTL UI</sub>
+</p>
+
+<p>
+  <img src="assets/ui/backend.svg" width="24" height="24" alt=""> &nbsp;<strong>Backend &amp; APIs</strong><br>
+  <code>Node.js</code> <code>Python</code> <code>FastAPI</code> <code>REST APIs</code> <code>Prisma</code>
+</p>
+
+<p>
+  <img src="assets/ui/data.svg" width="24" height="24" alt=""> &nbsp;<strong>Data &amp; architecture</strong><br>
+  <code>PostgreSQL</code> <code>Supabase</code> <code>SQL</code><br>
+  <sub>Database design · System design</sub>
+</p>
+
+<p>
+  <img src="assets/ui/quality.svg" width="24" height="24" alt=""> &nbsp;<strong>Quality &amp; delivery</strong><br>
+  <code>Git</code> <code>GitHub Actions</code> <code>Vitest</code> <code>Playwright</code> <code>Docker</code> <code>Linux</code> <code>Vercel</code>
+</p>
+
+<p>
+  <img src="assets/ui/systems.svg" width="24" height="24" alt=""> &nbsp;<strong>Systems &amp; AI</strong><br>
+  <code>Java</code> <code>C++17</code> <code>PyTorch</code> <code>OpenCV</code><br>
+  <sub>Socket programming · Computer vision</sub>
+</p>
 
 <details>
   <summary><strong>Public repository language snapshot</strong></summary>
@@ -51,8 +107,8 @@ Find more learning projects, computer vision, systems programming, and universit
   <p><sub>Snapshot from GitHub repository metadata on December 22, 2026. Each classified public non-fork project counts once according to its primary language; the profile repository, forks, private repositories, and repositories without a detected language are excluded. This is not a proficiency or activity score.</sub></p>
 </details>
 
-## Let's connect
+## <img src="assets/ui/connect.svg" width="24" height="24" alt=""> &nbsp;Let's connect
 
-If you're working on a product and looking for a remote engineer who enjoys building, learning, and solving practical problems, I'd love to hear from you.
+**Building something useful?** I'm interested in remote teams that value thoughtful engineering, practical problem-solving, and continuous learning.
 
-[Portfolio](https://rezayaghoubi.site/) · [LinkedIn](https://www.linkedin.com/in/reza-yaghoubi-81a761353/) · [Telegram](https://t.me/Re_ygh)
+[Portfolio →](https://rezayaghoubi.site/) &nbsp;·&nbsp; [LinkedIn →](https://www.linkedin.com/in/reza-yaghoubi-81a761353/) &nbsp;·&nbsp; [Telegram →](https://t.me/Re_ygh) &nbsp;·&nbsp; [Résumé →](https://rezayaghoubi.site/reza-yaghoubi-resume.pdf)
