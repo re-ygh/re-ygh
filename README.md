@@ -5,10 +5,17 @@
 </picture>
 
 <p align="center">
-  <a href="https://rezayaghoubi.site/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://rezayaghoubi.site/fa">فارسی</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf">Résumé (PDF)</a>
+  <a href="https://rezayaghoubi.site/"><img src="assets/badges/contact-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/"><img src="assets/badges/contact-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://t.me/Re_ygh"><img src="assets/badges/contact-telegram.svg" alt="Telegram"></a>
+  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf"><img src="assets/badges/contact-resume.svg" alt="Résumé (PDF)"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/re-ygh?tab=followers"><img src="https://img.shields.io/github/followers/re-ygh?style=flat-square&amp;label=Followers&amp;labelColor=303744&amp;color=A85E32" alt="GitHub followers"></a>
+  <a href="https://github.com/re-ygh?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fre-ygh&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;labelColor=303744&amp;color=A85E32" alt="Public repositories"></a>
+  <img src="assets/badges/status-location.svg" alt="Based in Iran">
+  <img src="assets/badges/status-availability.svg" alt="Open to remote work">
 </p>
 
 ## <img src="assets/ui/about.svg" width="24" height="24" alt=""> &nbsp;About me
@@ -66,34 +73,48 @@
 
 <sub>Explore additional systems, computer vision, and university projects in my pinned repositories below.</sub>
 
-## <img src="assets/ui/toolkit.svg" width="24" height="24" alt=""> &nbsp;Engineering toolkit
+## <img src="assets/ui/toolkit.svg" width="24" height="24" alt=""> &nbsp;Tech stack
 
-<p>
-  <img src="assets/ui/frontend.svg" width="24" height="24" alt=""> &nbsp;<strong>Frontend</strong><br>
-  <code>JavaScript</code> <code>React</code> <code>Next.js</code> <code>HTML</code> <code>CSS</code> <code>Tailwind CSS</code><br>
-  <sub>Responsive design · RTL UI</sub>
+<p align="center"><strong>Languages &amp; web fundamentals</strong></p>
+<p align="center">
+  <img src="assets/badges/javascript.svg" alt="JavaScript">
+  <img src="assets/badges/python.svg" alt="Python">
+  <img src="assets/badges/java.svg" alt="Java">
+  <img src="assets/badges/cplusplus.svg" alt="C++17">
+  <img src="assets/badges/html.svg" alt="HTML5">
+  <img src="assets/badges/css.svg" alt="CSS">
 </p>
 
-<p>
-  <img src="assets/ui/backend.svg" width="24" height="24" alt=""> &nbsp;<strong>Backend &amp; APIs</strong><br>
-  <code>Node.js</code> <code>Python</code> <code>FastAPI</code> <code>REST APIs</code> <code>Prisma</code>
+<p align="center"><strong>Frameworks &amp; libraries</strong></p>
+<p align="center">
+  <img src="assets/badges/react.svg" alt="React">
+  <img src="assets/badges/nextjs.svg" alt="Next.js">
+  <img src="assets/badges/tailwind.svg" alt="Tailwind CSS">
+  <img src="assets/badges/nodejs.svg" alt="Node.js">
+  <img src="assets/badges/fastapi.svg" alt="FastAPI">
+  <img src="assets/badges/prisma.svg" alt="Prisma">
+  <img src="assets/badges/pytorch.svg" alt="PyTorch">
+  <img src="assets/badges/opencv.svg" alt="OpenCV">
 </p>
+<p align="center"><sub>REST APIs · Responsive design · RTL UI · Computer vision</sub></p>
 
-<p>
-  <img src="assets/ui/data.svg" width="24" height="24" alt=""> &nbsp;<strong>Data &amp; architecture</strong><br>
-  <code>PostgreSQL</code> <code>Supabase</code> <code>SQL</code><br>
-  <sub>Database design · System design</sub>
+<p align="center"><strong>Databases &amp; architecture</strong></p>
+<p align="center">
+  <img src="assets/badges/postgres.svg" alt="PostgreSQL">
+  <img src="assets/badges/supabase.svg" alt="Supabase">
+  <img src="assets/badges/sql.svg" alt="SQL">
 </p>
+<p align="center"><sub>Database design · System design · Socket programming</sub></p>
 
-<p>
-  <img src="assets/ui/quality.svg" width="24" height="24" alt=""> &nbsp;<strong>Quality &amp; delivery</strong><br>
-  <code>Git</code> <code>GitHub Actions</code> <code>Vitest</code> <code>Playwright</code> <code>Docker</code> <code>Linux</code> <code>Vercel</code>
-</p>
-
-<p>
-  <img src="assets/ui/systems.svg" width="24" height="24" alt=""> &nbsp;<strong>Systems &amp; AI</strong><br>
-  <code>Java</code> <code>C++17</code> <code>PyTorch</code> <code>OpenCV</code><br>
-  <sub>Socket programming · Computer vision</sub>
+<p align="center"><strong>Testing &amp; delivery</strong></p>
+<p align="center">
+  <img src="assets/badges/git.svg" alt="Git">
+  <img src="assets/badges/actions.svg" alt="GitHub Actions">
+  <img src="assets/badges/vitest.svg" alt="Vitest">
+  <img src="assets/badges/playwright.svg" alt="Playwright">
+  <img src="assets/badges/docker.svg" alt="Docker">
+  <img src="assets/badges/linux.svg" alt="Linux">
+  <img src="assets/badges/vercel.svg" alt="Vercel">
 </p>
 
 <details>
@@ -111,4 +132,9 @@
 
 **Building something useful?** I'm interested in remote teams that value thoughtful engineering, practical problem-solving, and continuous learning.
 
-[Portfolio →](https://rezayaghoubi.site/) &nbsp;·&nbsp; [LinkedIn →](https://www.linkedin.com/in/reza-yaghoubi-81a761353/) &nbsp;·&nbsp; [Telegram →](https://t.me/Re_ygh) &nbsp;·&nbsp; [Résumé →](https://rezayaghoubi.site/reza-yaghoubi-resume.pdf)
+<p align="center">
+  <a href="https://rezayaghoubi.site/"><img src="assets/badges/contact-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/reza-yaghoubi-81a761353/"><img src="assets/badges/contact-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://t.me/Re_ygh"><img src="assets/badges/contact-telegram.svg" alt="Telegram"></a>
+  <a href="https://rezayaghoubi.site/reza-yaghoubi-resume.pdf"><img src="assets/badges/contact-resume.svg" alt="Résumé (PDF)"></a>
+</p>
